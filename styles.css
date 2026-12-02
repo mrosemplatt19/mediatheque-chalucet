@@ -746,7 +746,7 @@ p { margin: 0 0 1.1em; }
   .site-header { padding: 0.9rem 20px; }
   .btn-small { display: none; }
   .hero { padding-top: 7rem; }
-  .sun { top: 34%; right: -18%; width: 200px; opacity: 0.38; filter: blur(2px); }
+  .sun { display: none; }
   .hero-scroll { display: none; }
   .floor { grid-template-columns: 1fr; gap: 0.6rem; }
   .floor-no { font-size: 1.9rem; }
