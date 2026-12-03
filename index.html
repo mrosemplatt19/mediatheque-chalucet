@@ -8,6 +8,8 @@
   <meta property="og:title" content="Médiathèque Chalucet — Toulon">
   <meta property="og:description" content="La bibliothèque troisième lieu au cœur du quartier de la Connaissance et de la Créativité.">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://mrosemplatt19.github.io/mediatheque-chalucet/assets/img/hero-cour.jpg">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -27,6 +29,7 @@
     <a href="#histoire">Histoire</a>
     <a href="#espaces">Espaces</a>
     <a href="#collections">Collections</a>
+    <a href="#galerie">Galerie</a>
     <a href="#pratique">Pratique</a>
   </nav>
   <a class="btn btn-small" href="https://mediatheques.toulon.fr/toulon/mediatheque-chalucet.aspx" target="_blank" rel="noopener">Site officiel ↗</a>
@@ -42,13 +45,21 @@
       <div class="sun"></div>
     </div>
     <div class="hero-inner">
-      <p class="kicker reveal">Quartier de la Connaissance et de la Créativité</p>
-      <h1 class="reveal">Médiathèque<br><em>Chalucet</em></h1>
-      <p class="lede reveal">Une bibliothèque <strong>troisième lieu</strong> de 4 800 m², installée dans l'ancien Hôtel-Dieu de Toulon. Un lieu de vie, d'étude et de découverte, ouvert sur le jardin Alexandre&nbsp;I<sup>er</sup>.</p>
-      <div class="hero-actions reveal">
-        <a class="btn" href="#espaces">Explorer les espaces</a>
-        <a class="btn btn-ghost" href="#pratique">Horaires &amp; accès</a>
+      <div class="hero-copy">
+        <p class="kicker reveal">Quartier de la Connaissance et de la Créativité</p>
+        <h1 class="reveal">Médiathèque<br><em>Chalucet</em></h1>
+        <p class="lede reveal">Une bibliothèque <strong>troisième lieu</strong> de 4 800 m², installée dans l'ancien Hôtel-Dieu de Toulon. Un lieu de vie, d'étude et de découverte, ouvert sur le jardin Alexandre&nbsp;I<sup>er</sup>.</p>
+        <div class="hero-actions reveal">
+          <a class="btn" href="#espaces">Explorer les espaces</a>
+          <a class="btn btn-ghost" href="#pratique">Horaires &amp; accès</a>
+        </div>
       </div>
+
+      <figure class="hero-figure reveal">
+        <img src="assets/img/hero-cour.jpg" width="1500" height="1125" alt="La cour intérieure de la médiathèque Chalucet, ses façades claires et la grande sculpture en forme de croix">
+        <figcaption>La cour intérieure de l'Hôtel-Dieu</figcaption>
+      </figure>
+
       <dl class="stats reveal">
         <div><dt>4 800 m²</dt><dd>dont 3 200 m² ouverts au public</dd></div>
         <div><dt>3 niveaux</dt><dd>un programme architectural complet</dd></div>
@@ -73,6 +84,10 @@
         <figure class="quote">
           <blockquote>« Entre ordre et mouvement »</blockquote>
           <figcaption>Le parti architectural — tons blancs, symétrie et liberté</figcaption>
+        </figure>
+        <figure class="fig-archive reveal">
+          <img src="assets/img/hospices-1853.jpg" width="1300" height="952" loading="lazy" alt="Gravure de 1853 : vue générale des hospices civils de Toulon, avec le mont Faron en arrière-plan">
+          <figcaption>Vue des hospices civils de Toulon, 1853 — l'emprise hospitalière avant la réhabilitation</figcaption>
         </figure>
       </div>
     </div>
@@ -183,11 +198,47 @@
     </div>
   </section>
 
+  <!-- GALERIE -->
+  <section class="section galerie" id="galerie">
+    <div class="wrapper">
+      <div class="section-head reveal">
+        <p class="eyebrow">04 — En images</p>
+        <h2>Le lieu,<br>en regards</h2>
+        <p class="section-sub">La chapelle restaurée, la cour intérieure, le jardin et le portail de l'Hôtel-Dieu : quelques vues pour prendre la mesure des volumes et de la lumière du bâtiment.</p>
+      </div>
+
+      <div class="gal-grid">
+        <figure class="gal-item gal-a reveal">
+          <img src="assets/img/chapelle-facade.jpg" width="1200" height="900" loading="lazy" alt="La chapelle de l'ancien Hôtel-Dieu, colonnade et fronton classiques sous un ciel bleu">
+          <figcaption class="gal-cap"><span>La chapelle</span><em>Ancienne chapelle de l'Hôtel-Dieu</em></figcaption>
+        </figure>
+        <figure class="gal-item gal-b reveal">
+          <img src="assets/img/chapelle-interieur.jpg" width="1100" height="1466" loading="lazy" alt="Intérieur de la chapelle restaurée : sol en damier, arcs blancs et anneaux de lumière au plafond">
+          <figcaption class="gal-cap"><span>La nef</span><em>Espace d'exposition</em></figcaption>
+        </figure>
+        <figure class="gal-item gal-c reveal">
+          <img src="assets/img/jardin-bassin.jpg" width="1400" height="875" loading="lazy" alt="Le jardin et le bassin, avec les façades basses de la médiathèque en arrière-plan">
+          <figcaption class="gal-cap"><span>Le jardin</span><em>Face au jardin Alexandre Ier</em></figcaption>
+        </figure>
+        <figure class="gal-item gal-d reveal">
+          <img src="assets/img/pavillon-entree.jpg" width="1200" height="800" loading="lazy" alt="Le pavillon d'entrée de l'ancien hôpital Chalucet, son porche voûté et l'inscription Hôtel-Dieu">
+          <figcaption class="gal-cap"><span>Le pavillon d'entrée</span><em>Inscription « Hôtel-Dieu »</em></figcaption>
+        </figure>
+        <figure class="gal-item gal-e reveal">
+          <img src="assets/img/hero-cour.jpg" width="1500" height="1125" loading="lazy" alt="La cour intérieure et sa grande sculpture verticale, entourée des façades rénovées">
+          <figcaption class="gal-cap"><span>La cour</span><em>Cœur du quartier Chalucet</em></figcaption>
+        </figure>
+      </div>
+
+      <p class="gal-credit muted">Photographies : <strong>TCY</strong>, licence <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via <a href="https://commons.wikimedia.org/wiki/Category:H%C3%B4pital_Chalucet" target="_blank" rel="noopener">Wikimedia Commons</a>.</p>
+    </div>
+  </section>
+
   <!-- PRATIQUE -->
   <section class="section pratique" id="pratique">
     <div class="wrapper">
       <div class="section-head reveal">
-        <p class="eyebrow">04 — Infos pratiques</p>
+        <p class="eyebrow">05 — Infos pratiques</p>
         <h2>Venir à Chalucet</h2>
       </div>
 
@@ -253,6 +304,7 @@
     <div>
       <p class="footer-brand">Médiathèque Chalucet</p>
       <p class="muted">Site de présentation non officiel, réalisé à partir d'informations publiques. Pour toute information à jour, consultez le site du réseau des bibliothèques de Toulon.</p>
+      <p class="muted footer-credit">Photographies : TCY, <a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a>, via Wikimedia Commons.</p>
     </div>
     <div>
       <p class="footer-title">Sources</p>
